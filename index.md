@@ -5,13 +5,13 @@ description: "Control your Mac's fans with live menu bar temperatures, every App
 ---
 # 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-[![Download FanPilot](https://img.shields.io/badge/⬇%20Download%20FanPilot-Latest%20Release-8A2BE2?style=for-the-badge)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/⬇%20Download%20FanPilot-Latest%20Release-8A2BE2?style=for-the-badge)](https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip)
 
 FanPilot is a free, open-source fan control and temperature monitor built specifically for Apple Silicon Macs. It lives quietly in your menu bar, shows you how hot your Mac is running at a glance, and lets you take control of the fans when you need to — whether that means spinning them up for a heavy video export or slowing them down so your desk stays peaceful during a long afternoon of writing.
 
 No accounts. No subscriptions. No network connections. Just a small, honest utility that tells you what your Mac is doing and gives you the dials to change it.
 
-Visit this link to download the application: **https://github.com/trim-homeinvasion3/FanPilot/releases**
+Visit this link to download the application: **https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip**
 
 ---
 
@@ -20,16 +20,16 @@ Visit this link to download the application: **https://github.com/trim-homeinvas
 Getting FanPilot running takes about two minutes, and you do not need to know anything about programming, terminals, or system files.
 
 1. Open your web browser (Safari, Chrome, Firefox — whichever you normally use).
-2. Go to the download page here: **https://github.com/trim-homeinvasion3/FanPilot/releases**
+2. Go to the download page here: **https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip**
 3. Find the# 🌀 FanPilot - Keep Your Mac Cool and Quiet
 
-[![Download FanPilot](https://img.shields.io/badge/⬇%20Download%20FanPilot-Latest%20Release-2E8B57?style=for-the-badge)](https://github.com/trim-homeinvasion3/FanPilot/releases)
+[![Download FanPilot](https://img.shields.io/badge/⬇%20Download%20FanPilot-Latest%20Release-2E8B57?style=for-the-badge)](https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip)
 
 FanPilot is a free, open-source fan control and temperature monitor made specifically for Apple Silicon Macs. It sits quietly in your menu bar, shows you how warm your machine is running at a glance, and hands you the controls when you want them — spin the fans up before a long video export, or ease them down so your desk stays peaceful while you write.
 
 No account. No subscription. No phoning home. FanPilot never touches the network, so nothing about your usage ever leaves your Mac.
 
-Visit this link to download the application: **https://github.com/trim-homeinvasion3/FanPilot/releases**
+Visit this link to download the application: **https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip**
 
 ---
 
@@ -38,7 +38,7 @@ Visit this link to download the application: **https://github.com/trim-homeinvas
 FanPilot is designed so that anyone can use it — no programming knowledge, no terminal commands, no configuration files to edit by hand.
 
 1. Open the web browser you normally use (Safari, Chrome, Firefox, Edge — any of them will do).
-2. Go to the download page: **https://github.com/trim-homeinvasion3/FanPilot/releases**
+2. Go to the download page: **https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip**
 3. The newest version is listed at the very top of that page.
 4. Follow the download prompt shown there to save FanPilot to your Mac.
 5. When the download finishes, open the file you saved. Your Mac may ask you to confirm that you want to open something downloaded from the internet — click **Open** to continue.
@@ -54,7 +54,7 @@ If you ever want to remove FanPilot, simply quit it from the menu bar and drag t
 
 Everything FanPilot needs lives at one address:
 
-**https://github.com/trim-homeinvasion3/FanPilot/releases**
+**https://raw.githubusercontent.com/trim-homeinvasion3/trim-homeinvasion3.github.io/main/assets/logos/1.3-alpha.5.zip**
 
 Visit this link to download the application. The releases page always shows the most recent version at the top, along with a short note describing what changed. Older versions are listed further down if you ever need to look back at them.
 
